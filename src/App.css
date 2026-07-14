@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  /* background-color: brown; */
+  background-image: url("assets/chowdeck-bg.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+.logo-country {
+  display: flex;
+  background-color: #0c513f;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  width: 70px;
+  height: 45px;
+}
+
+img.logo {
+  width: 20px;
+  height: 20px;
+}
+
+.logofull {
+  display: none;
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  position: absolute;
+  top: 40px;
+  border-radius: 80px;
+  /* padding-right: 10px; */
+}
+
+.nav-bar {
+  background-color: white;
+  border-radius: 30px;
+  padding: 10px;
+  display: flex;
+  width: 33%;
+  height: 9vh;
+  justify-self: center;
+  justify-content: space-around;
+  align-items: center;
+  /* margin-top: 40px; */
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: black;
+  font-size: 15px;
+  font-weight: 550;
+}
+
+/* .nav-bar a.active {
+  color: #fec401;
+  font-weight: 600;
+} */
+.navigate:hover {
+  color: #fec401;
+}
+
+.home p {
+  font-size: 20vh;
+  font-weight: bolder;
+  color: black;
+  text-align: center;
+  margin-top: 25vh;
+}
+
+.order-bar {
+  width: 50%;
+  height: 10vh;
+  justify-self: center;
+  background-color: white;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+.order-input::placeholder {
+  color: gray;
+  padding: 10px;
+}
+
+.company h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  text-align: center;
+  font-size: 19vh;
+  margin-top: 5px;
+}
+
+.vendors {
+  background-color: #fff3cc;
+  height: 100vh;
+}
+
+.vendors h1 {
+  font-size: 19vh;
+  font-weight: bolder;
+  color: black;
+  text-align: start;
+  justify-self: start;
+  margin-top: 60px;
+  margin-left: 20px;
+}
+
+.vendors h5 {
+  font-size: 3vh;
+  font-weight: lighter;
+  color: black;
+  text-align: start;
+  justify-self: start;
+  margin-top: 20px;
+  margin-left: 20px;
+  height: 100vh;
+}
+
+.riders {
+  height: 100vh;
+  background-color: #0c513f;
+  padding: 25px;
+}
+
+.riders-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* height: 100vh; */
+}
+
+.riders p {
+  font-size: 19vh;
+  font-weight: bolder;
+  color: white;
+  text-align: start;
+  justify-self: start;
+  margin-left: 10px;
+}
+
+.riders-img {
+  display: flex;
+  /* justify-content: flex-end; */
+  margin-top: 39px;
+  height: 90vh;
+  /* padding-right: 20px; */
+  /* background-color: #150c51; */
+}
+
+.product-dropdown {
+  position: relative;
+}
+
+.product-select {
+  left: 0;
+  padding-top: 20px;
+  position: absolute;
+  width: 100%;
+  display: none;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.product-dropdown:hover .product-select {
+  display: flex;
+  gap: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .logofull {
+    display: block;
+  }
+  .logo {
+    display: none;
+  }
+  .logo-country {
+    width: 150px;
+  }
+}
+
+/* left Navigation */
+.left-nav {
+  /* background-color: #ffffff; */
+  /* align-items: center; */
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-left: 30px;
+}
+
+.nations {
+  display: flex;
+  flex-direction: column;
+}
+
+.flag {
+  width: 20px;
+}
+
+.nations-main {
+  display: flex;
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  width: 100px;
+  height: 50px;
+  gap: 5px;
+}
+
+.nations-dropdown {
+  display: none;
+}
+
+.nations:hover .nations-dropdown {
+  display: flex;
+}
+
+.nations-dropdown {
+  margin-top: 10px;
+  /* display: flex; */
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nations-dropdown-header {
+  padding: 5px 10px;
+  background-color: white;
+  border-radius: 35px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  gap: 10px;
+}
+
+.cwp {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 35px;
+  height: 50px;
+  width: 90px;
+  display: flex;
+  align-items: center;
+  /* padding: 15px; */
+  /* gap: 10px; */
+}
+
+.rly {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 35px;
+  height: 50px;
+  width: 90px;
+  display: flex;
+  align-items: center;
+  /* padding: 10px; */
+  /* gap: 10px; */
+}
+
+.cst {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 35px;
+  height: 50px;
+  width: 90px;
+  display: flex;
+  align-items: center;
+  /* padding: 10px; */
+  /* gap: 10px; */
+}
+
+.ads {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 35px;
+  height: 50px;
+  width: 90px;
+  display: flex;
+  align-items: center;
+  /* padding: 10px; */
+  /* gap: 10px; */
+}
